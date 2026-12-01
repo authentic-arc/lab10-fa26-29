@@ -1,4 +1,4 @@
-<div style="cursor: url(&quot;data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='24' height='24' viewBox='0 0 24 24'><circle cx='12' cy='12' r='10' fill='rgba(0, 123, 255, 0.5)' stroke='red' stroke-width='2'/></svg>&quot;) 12 12, auto;">
+
 
 Im so hungry 
 
@@ -12,5 +12,6 @@ Im so hungry
 
 **tis weather is killing meeee**
 
-</div>
+![Typing SVG](https://demolab.com...)
+
 
