@@ -12,6 +12,6 @@ Im so hungry
 
 **tis weather is killing meeee**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=In+this+town+everyone+is+text;a+chud+text)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=In+this+town+everyone+is;a+chud)](https://git.io/typing-svg)
 
 
